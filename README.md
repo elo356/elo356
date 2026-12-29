@@ -2,8 +2,8 @@
 
 
 ## 🌐 Socials:
-### @amelo.studio16
-### amelostudio.me
+### @amelostudiopr
+### amelostudiopr.com
 ### https://sway.cloud.microsoft/OGlU0XKLNA0HP6o2
 
 # 💻 Tech Stack:
